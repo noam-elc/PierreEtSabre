@@ -11,6 +11,18 @@ public class Humain {
 		this.argent = argent;
 	}
 
+	public String getNom() {
+		return nom;
+	}
+
+	public String getBoissonFavorite() {
+		return boisson;
+	}
+
+	public int getArgent() {
+		return argent;
+	}
+
 	public void direBonjour() {
 		parler("Bonjour ! Je m'appelle " + nom + " et j'aime boire du " + boisson + ".");
 	}
@@ -19,11 +31,11 @@ public class Humain {
 		parler("Mhmm, un bon verre de " + boisson + " ! GLOUPS !");
 	}
 
-	private void gagnerArgent(int gain) {
+	protected void gagnerArgent(int gain) {
 		argent += gain;
 	}
 
-	private void perdreArgent(int perte) {
+	protected void perdreArgent(int perte) {
 		argent -= perte;
 	}
 
